@@ -1,0 +1,16 @@
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\bin\Debug\net11.0\HemsServer.exe
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\bin\Debug\net11.0\HemsServer.deps.json
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\bin\Debug\net11.0\HemsServer.runtimeconfig.json
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\bin\Debug\net11.0\HemsServer.runtimeconfig.dev.json
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\bin\Debug\net11.0\HemsServer.dll
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\bin\Debug\net11.0\HemsServer.pdb
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\obj\Debug\net11.0\HemsServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\obj\Debug\net11.0\HemsServer.AssemblyInfoInputs.cache
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\obj\Debug\net11.0\HemsServer.AssemblyInfo.cs
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\obj\Debug\net11.0\HemsServer.csproj.CoreCompileInputs.cache
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\obj\Debug\net11.0\HemsServer.dll
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\obj\Debug\net11.0\refint\HemsServer.dll
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\obj\Debug\net11.0\HemsServer.pdb
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\obj\Debug\net11.0\HemsServer.genruntimeconfig.cache
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\obj\Debug\net11.0\ref\HemsServer.dll
+C:\Users\20731\desktop\program\计算机网络\大作业\HemsServer\obj\Debug\net11.0\HemsServer.csproj.Up2Date
