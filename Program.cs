@@ -1,9 +1,12 @@
 ﻿using System.Net;
 using System.Net.Sockets;
 using System.Text;
+using System.Text.Json;
+using System.IO;
 
 Console.WriteLine("HEMS server starting...");
-Socket SocketFD = new Socket(AddressFamily.InterNetwork, SocketType.Stream, ProtocolType.Tcp); //return file handle for socket\
+Socket SocketFD = new Socket(AddressFamily.InterNetwork, SocketType.Stream, ProtocolType.Tcp); //return file handle for socket
+Directory.CreateDirectory("data");
 byte[] receive_buffer = new byte[1024];
 try
 {
@@ -26,13 +29,27 @@ try
             else 
             {
                 string received_data = Encoding.ASCII.GetString(receive_buffer, 0, bytes_received);//将接收到的字节数据转换为字符串
-                //Console.WriteLine(received_data);
                 Pending_data += received_data;
                 if (Pending_data.Contains("\r\n"))
                 {
+                    data_t data = Functions.Resolve_data(Pending_data);
+
+                    // 按服务器接收日期生成文件名
+                    DateTime received_time = DateTime.Now;
+                    string file_path = Path.Combine("data","energy_" + received_time.ToString("yyyy-MM-dd") + ".csv"
+                    );
+                    // 新文件先写入表头
+                    if (!File.Exists(file_path))
+                    {
+                        File.AppendAllText(file_path,"received_time,id,sn,power,state,sample_time\r\n",Encoding.UTF8);
+                    }
+                    // 将本条记录追加到文件末尾
+                    string record = string.Format("{0},{1},{2},{3},{4},{5}\r\n",received_time.ToString("yyyy-MM-dd HH:mm:ss"),data.id,data.sn,data.power,data.state,data.time);
+                    File.AppendAllText(file_path, record, Encoding.UTF8);
+
                     byte[] reply = Encoding.ASCII.GetBytes(Pending_data);
                     ConnectFD.Send(reply);
-                    Console.WriteLine(Pending_data);
+                    Console.WriteLine($"Received data: type={data.type}, id={data.id}, sn={data.sn}, power={data.power}, state={data.state}, time={data.time}");
                     Pending_data = ""; //清空待处理数据
                 }
             }
